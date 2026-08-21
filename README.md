@@ -12,7 +12,8 @@ Operators
 Conditionals (if/else)
 
 ## How to run
-1. Compile: `gcc calculator.c -o calculator`
+1. Compile: gcc main.c -o calculator
+
 2. Run: `./calculator`
 
 ## Example
